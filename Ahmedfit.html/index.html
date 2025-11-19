@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <title>Ahmed Fit - الرئيسية</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    />
+
+    <style>
+        :root {
+            --af-yellow: #ffd54a;
+            --af-orange: #ff8a3d;
+            --af-dark: #111111;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: var(--af-dark);
+            font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        }
+
+        .af-navbar {
+            border-bottom: 1px solid #eee;
+        }
+
+        .navbar-brand {
+            font-weight: 800;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .af-highlight {
+            color: var(--af-orange);
+        }
+
+        .af-btn-main {
+            background: linear-gradient(135deg, var(--af-yellow), var(--af-orange));
+            border: none;
+            color: #000;
+            font-weight: 600;
+        }
+
+        .af-btn-main:hover {
+            opacity: 0.9;
+        }
+
+        .af-hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+        }
+
+        .af-section-title {
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+
+        .af-card {
+            border-radius: 16px;
+            border: 1px solid #f1f1f1;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .af-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.06);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white af-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="af-highlight">Ahmed</span> Fit
+            </a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar"
+                aria-expanded="false"
+                aria-label="Toggle navigation"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">المنتجات</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">عن المتجر</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">تواصل معنا</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="af-hero">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h1 class="display-5 fw-bold mb-3">
+                        متجر <span class="af-highlight">Ahmed Fit</span><br />
+                        ملابسك الرياضية ستايل & راحة 🏃‍♂️
+                    </h1>
+                    <p class="lead mb-4">
+                        تيشيرتات، شورتات، بدلات رياضية، مطارات ماء، جوارب، قفازات تمرين، ومج للبروتين…
+                        كل ما تحتاجه لتمرين أنيق ومريح في مكان واحد.
+                    </p>
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="products.html" class="btn af-btn-main btn-lg">
+                            تصفّح المنتجات
+                        </a>
+                        <a href="contact.html" class="btn btn-outline-dark btn-lg">
+                            تواصل معنا
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6 text-center">
+                    
+                    <div class="rounded-4 border p-3">
+                        <img
+                            src="./img/1.jpg"
+                            class="img-fluid rounded-4"
+                            alt="ملابس وأدوات رياضية Ahmed Fit"
+                        />
+                    </div>
+                    <small class="text-muted d-block mt-2">
+                       
+                    </small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="af-section-title text-center mb-4">
+                أقسام Ahmed Fit
+            </h2>
+            <p class="text-center mb-5 text-muted">
+                اختر القسم المفضّل لديك وابدأ تجهيز جدول تمارينك مع أفضل ملابس وأدوات رياضية.
+            </p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card af-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">ملابس رياضية</h5>
+                            <p class="card-text text-muted">
+                                تيشيرتات، شورتات، وبدلات رياضية مريحة بتصاميم عصرية مناسبة للتمرين
+                                والنادي اليومي.
+                            </p>
+                            <a href="products.html" class="btn btn-sm af-btn-main">
+                                مشاهدة الملابس
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card af-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">إكسسوارات التمرين</h5>
+                            <p class="card-text text-muted">
+                                مطارات ماء، جوارب رياضية، قفازات تمرين، وغيرها من الأدوات اللي تكمل
+                                أسلوبك الرياضي.
+                            </p>
+                            <a href="products.html#accessories" class="btn btn-sm af-btn-main">
+                                مشاهدة الإكسسوارات
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card af-card h-100">
+                        <div class="card-body">
+                            <h5 class="card-title">بروتين & بعد التمرين</h5>
+                            <p class="card-text text-muted">
+                                مجّات للبروتين وشكل عصري لكوبك بعد التمرين، يحفّزك تكمل مشوار الـ
+                                fitness بأناقة.
+                            </p>
+                            <a href="products.html#protein" class="btn btn-sm af-btn-main">
+                                مشاهدة مجّات البروتين
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-3 border-top">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <p class="mb-0 text-muted">
+                © <span id="year"></span> Ahmed Fit. جميع الحقوق محفوظة.
+            </p>
+            <div class="d-flex gap-3">
+                <a href="about.html" class="text-muted text-decoration-none">من نحن</a>
+                <a href="contact.html" class="text-muted text-decoration-none">الدعم الفني</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
